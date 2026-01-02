@@ -1,10 +1,14 @@
 
 ## class-publisher.php
 
-- [`pubsubhubbub_comment_feed_urls`](pubsubhubbub_comment_feed_urls)
-- [`pubsubhubbub_feed_urls`](pubsubhubbub_feed_urls)
-- [`pubsubhubbub_hub_urls`](pubsubhubbub_hub_urls)
-- [`pubsubhubbub_publish_update_response`](pubsubhubbub_publish_update_response)
+- [~~`pubsubhubbub_comment_feed_urls`~~](pubsubhubbub_comment_feed_urls) **DEPRECATED** Use `websub_comment_feed_urls` instead
+- [~~`pubsubhubbub_feed_urls`~~](pubsubhubbub_feed_urls) **DEPRECATED** Use `websub_feed_urls` instead
+- [~~`pubsubhubbub_hub_urls`~~](pubsubhubbub_hub_urls) **DEPRECATED** Use `websub_hub_urls` instead
+- [~~`pubsubhubbub_publish_update_response`~~](pubsubhubbub_publish_update_response) **DEPRECATED** Use `websub_publish_update_response` instead
+- [`websub_comment_feed_urls`](websub_comment_feed_urls) Filter the list of comment feed URLs to publish to the hub.
+- [`websub_feed_urls`](websub_feed_urls) Filter the list of feed URLs to publish to the hub for a post.
+- [`websub_hub_urls`](websub_hub_urls) Filter the list of hub URLs to publish updates to.
+- [`websub_publish_update_response`](websub_publish_update_response) Fires after publishing an update to a hub.
 
 ## class-subscriber-controller.php
 
@@ -29,9 +33,14 @@
 
 ## functions.php
 
-- [`pubsubhubbub_show_discovery`](pubsubhubbub_show_discovery)
-- [`pubsubhubbub_show_discovery_for_comment_feed_types`](pubsubhubbub_show_discovery_for_comment_feed_types)
-- [`pubsubhubbub_show_discovery_for_feed_types`](pubsubhubbub_show_discovery_for_feed_types)
-- [`pubsubhubbub_supported_comment_feed_types`](pubsubhubbub_supported_comment_feed_types)
-- [`pubsubhubbub_supported_feed_types`](pubsubhubbub_supported_feed_types)
+- [~~`pubsubhubbub_show_discovery`~~](pubsubhubbub_show_discovery) **DEPRECATED** Use `websub_show_discovery` instead
+- [~~`pubsubhubbub_show_discovery_for_comment_feed_types`~~](pubsubhubbub_show_discovery_for_comment_feed_types) **DEPRECATED** Use `websub_show_discovery_for_comment_feed_types` instead
+- [~~`pubsubhubbub_show_discovery_for_feed_types`~~](pubsubhubbub_show_discovery_for_feed_types) **DEPRECATED** Use `websub_show_discovery_for_feed_types` instead
+- [~~`pubsubhubbub_supported_comment_feed_types`~~](pubsubhubbub_supported_comment_feed_types) **DEPRECATED** Use `websub_supported_comment_feed_types` instead
+- [~~`pubsubhubbub_supported_feed_types`~~](pubsubhubbub_supported_feed_types) **DEPRECATED** Use `websub_supported_feed_types` instead
 - [`self_link`](self_link)
+- [`websub_show_discovery`](websub_show_discovery) Filter whether to show WebSub discovery links.
+- [`websub_show_discovery_for_comment_feed_types`](websub_show_discovery_for_comment_feed_types) Filter the list of comment feed types that show WebSub discovery.
+- [`websub_show_discovery_for_feed_types`](websub_show_discovery_for_feed_types) Filter the list of feed types that show WebSub discovery.
+- [`websub_supported_comment_feed_types`](websub_supported_comment_feed_types) Filter the list of supported comment feed types for WebSub.
+- [`websub_supported_feed_types`](websub_supported_feed_types) Filter the list of supported feed types for WebSub.

@@ -1,28 +1,39 @@
+> **DEPRECATED**
+> This hook was deprecated in version 4.0.0.
+> Use `websub_show_discovery` instead.
+
+
+Filter whether to show WebSub discovery links.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'pubsubhubbub_show_discovery' filter.
+ * Filter whether to show WebSub discovery links.
  *
- * @param mixed $show_discovery 
- * @return mixed The filtered value.
+ * @param bool   $show_discovery 
+ * @param string $4_0_0 
+ * @param string $websub_show_discovery 
+ * @return bool The filtered value.
  */
-function my_pubsubhubbub_show_discovery_callback( $show_discovery ) {
+function my_pubsubhubbub_show_discovery_callback( bool $show_discovery, string $4_0_0, string $websub_show_discovery ) {
     // Your code here.
     return $show_discovery;
 }
-add_filter( 'pubsubhubbub_show_discovery', 'my_pubsubhubbub_show_discovery_callback' );
+add_filter( 'pubsubhubbub_show_discovery', 'my_pubsubhubbub_show_discovery_callback', 10, 3 );
 ```
 
 ## Parameters
 
-- `$show_discovery`
+- *`bool`* `$show_discovery` Whether to show discovery links.
+- *`string`* `$4_0_0`
+- *`string`* `$websub_show_discovery`
 
 ## Files
 
-- [includes/functions.php:51](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L51)
+- [includes/functions.php:75](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L75)
 ```php
-\apply_filters( 'pubsubhubbub_show_discovery', $show_discovery )
+\apply_filters_deprecated( 'pubsubhubbub_show_discovery', array( $show_discovery ), '4.0.0', 'websub_show_discovery' )
 ```
 
 

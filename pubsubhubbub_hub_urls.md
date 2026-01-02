@@ -1,28 +1,39 @@
+> **DEPRECATED**
+> This hook was deprecated in version 4.0.0.
+> Use `websub_hub_urls` instead.
+
+
+Filter the list of hub URLs to publish updates to.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'pubsubhubbub_hub_urls' filter.
+ * Filter the list of hub URLs to publish updates to.
  *
- * @param mixed $hub_urls 
- * @return mixed The filtered value.
+ * @param array  $hub_urls 
+ * @param string $4_0_0 
+ * @param string $websub_hub_urls 
+ * @return array The filtered value.
  */
-function my_pubsubhubbub_hub_urls_callback( $hub_urls ) {
+function my_pubsubhubbub_hub_urls_callback( array $hub_urls, string $4_0_0, string $websub_hub_urls ) {
     // Your code here.
     return $hub_urls;
 }
-add_filter( 'pubsubhubbub_hub_urls', 'my_pubsubhubbub_hub_urls_callback' );
+add_filter( 'pubsubhubbub_hub_urls', 'my_pubsubhubbub_hub_urls_callback', 10, 3 );
 ```
 
 ## Parameters
 
-- `$hub_urls`
+- *`array`* `$hub_urls` List of hub URLs.
+- *`string`* `$4_0_0`
+- *`string`* `$websub_hub_urls`
 
 ## Files
 
-- [includes/class-publisher.php:150](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L150)
+- [includes/class-publisher.php:174](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L174)
 ```php
-\apply_filters( 'pubsubhubbub_hub_urls', $hub_urls )
+\apply_filters_deprecated( 'pubsubhubbub_hub_urls', array( $hub_urls ), '4.0.0', 'websub_hub_urls' )
 ```
 
 

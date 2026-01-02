@@ -20,7 +20,7 @@ add_filter( 'self_link', 'my_self_link_callback' );
 
 ## Files
 
-- [includes/functions.php:64](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L64)
+- [includes/functions.php:91](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L91)
 ```php
 \apply_filters( 'self_link', \set_url_scheme( 'http://' . $host['host'] . $request_uri ) )
 ```

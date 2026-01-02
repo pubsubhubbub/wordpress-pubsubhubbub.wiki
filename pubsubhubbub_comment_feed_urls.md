@@ -1,30 +1,39 @@
+> **DEPRECATED**
+> This hook was deprecated in version 4.0.0.
+> Use `websub_comment_feed_urls` instead.
+
+
+Filter the list of comment feed URLs to publish to the hub.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'pubsubhubbub_comment_feed_urls' filter.
+ * Filter the list of comment feed URLs to publish to the hub.
  *
- * @param mixed $feed_urls 
- * @param mixed $comment_id 
- * @return mixed The filtered value.
+ * @param array  $feed_urls 
+ * @param int    $comment_id 
+ * @param string $websub_comment_feed_urls 
+ * @return array The filtered value.
  */
-function my_pubsubhubbub_comment_feed_urls_callback( $feed_urls, $comment_id ) {
+function my_pubsubhubbub_comment_feed_urls_callback( array $feed_urls, int $comment_id, string $websub_comment_feed_urls ) {
     // Your code here.
     return $feed_urls;
 }
-add_filter( 'pubsubhubbub_comment_feed_urls', 'my_pubsubhubbub_comment_feed_urls_callback', 10, 2 );
+add_filter( 'pubsubhubbub_comment_feed_urls', 'my_pubsubhubbub_comment_feed_urls_callback', 10, 3 );
 ```
 
 ## Parameters
 
-- `$feed_urls`
-- `$comment_id`
+- *`array`* `$feed_urls` List of comment feed URLs.
+- *`int`* `$comment_id` The comment ID that triggered the publish.
+- *`string`* `$websub_comment_feed_urls`
 
 ## Files
 
-- [includes/class-publisher.php:47](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L47)
+- [includes/class-publisher.php:55](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L55)
 ```php
-\apply_filters( 'pubsubhubbub_comment_feed_urls', $feed_urls, $comment_id )
+\apply_filters_deprecated( 'pubsubhubbub_comment_feed_urls', array( $feed_urls, $comment_id ), '4.0.0', 'websub_comment_feed_urls' )
 ```
 
 

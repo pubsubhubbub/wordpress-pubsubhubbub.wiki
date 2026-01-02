@@ -1,28 +1,39 @@
+> **DEPRECATED**
+> This hook was deprecated in version 4.0.0.
+> Use `websub_show_discovery_for_feed_types` instead.
+
+
+Filter the list of feed types that show WebSub discovery.
+
 ## Auto-generated Example
 
 ```php
 /**
- * Callback function for the 'pubsubhubbub_show_discovery_for_feed_types' filter.
+ * Filter the list of feed types that show WebSub discovery.
  *
- * @param mixed $supported_feed_types 
- * @return mixed The filtered value.
+ * @param array  $feed_types_list_of_feed_types 
+ * @param string $4_0_0 
+ * @param string $websub_show_discovery_for_feed_types 
+ * @return array The filtered value.
  */
-function my_pubsubhubbub_show_discovery_for_feed_types_callback( $supported_feed_types ) {
+function my_pubsubhubbub_show_discovery_for_feed_types_callback( array $feed_types_list_of_feed_types, string $4_0_0, string $websub_show_discovery_for_feed_types ) {
     // Your code here.
-    return $supported_feed_types;
+    return $feed_types_list_of_feed_types;
 }
-add_filter( 'pubsubhubbub_show_discovery_for_feed_types', 'my_pubsubhubbub_show_discovery_for_feed_types_callback' );
+add_filter( 'pubsubhubbub_show_discovery_for_feed_types', 'my_pubsubhubbub_show_discovery_for_feed_types_callback', 10, 3 );
 ```
 
 ## Parameters
 
-- `$supported_feed_types`
+- *`array`* `$feed_types_list_of_feed_types` Other variable names: `$array`
+- *`string`* `$4_0_0`
+- *`string`* `$websub_show_discovery_for_feed_types`
 
 ## Files
 
-- [includes/functions.php:40](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L40)
+- [includes/functions.php:47](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L47)
 ```php
-\apply_filters( 'pubsubhubbub_show_discovery_for_feed_types', get_supported_feed_types() )
+\apply_filters_deprecated( 'pubsubhubbub_show_discovery_for_feed_types', array( get_supported_feed_types() ), '4.0.0', 'websub_show_discovery_for_feed_types' )
 ```
 
 
