@@ -25,7 +25,7 @@ add_action( 'websub_pre_*', 'my_websub_pre_{$mode}_callback' );
 
 ## Files
 
-- [includes/class-subscriber.php:103](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L103)
+- [includes/class-subscriber.php:105](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L105)
 ```php
 \do_action( 'websub_pre_' . $mode, $topic_url, $subscription_id, $hub_url )
 ```

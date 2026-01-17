@@ -25,17 +25,17 @@ add_action( 'websub_*', 'my_websub_{$mode}_callback' );
 
 ## Files
 
-- [includes/class-subscriber.php:150](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L150)
+- [includes/class-subscriber.php:152](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L152)
 ```php
 \do_action( 'websub_' . $mode . '_error', $topic_url, $subscription_id, $response )
 ```
 
-- [includes/class-subscriber.php:165](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L165)
+- [includes/class-subscriber.php:167](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L167)
 ```php
 \do_action( 'websub_' . $mode . '_success', $topic_url, $subscription_id, $response )
 ```
 
-- [includes/class-subscriber.php:182](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L182)
+- [includes/class-subscriber.php:184](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L184)
 ```php
 \do_action( 'websub_' . $mode . '_error', $topic_url, $subscription_id, $error )
 ```

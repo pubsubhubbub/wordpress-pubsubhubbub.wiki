@@ -27,7 +27,7 @@ add_filter( 'websub_subscribe_args', 'my_websub_subscribe_args_callback', 10, 3 
 
 ## Files
 
-- [includes/class-subscriber.php:81](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L81)
+- [includes/class-subscriber.php:83](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L83)
 ```php
 \apply_filters( 'websub_subscribe_args', $args, $topic_url, $subscription_id )
 ```
