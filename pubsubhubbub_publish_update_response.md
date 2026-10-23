@@ -29,7 +29,7 @@ add_action( 'pubsubhubbub_publish_update_response', 'my_pubsubhubbub_publish_upd
 
 ## Files
 
-- [includes/class-publisher.php:145](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L145)
+- [includes/class-publisher.php:144](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L144)
 ```php
 \do_action_deprecated( 'pubsubhubbub_publish_update_response', array( $response ), '4.0.0', 'websub_publish_update_response' )
 ```

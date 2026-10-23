@@ -25,7 +25,7 @@ add_filter( 'websub_feed_urls', 'my_websub_feed_urls_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-publisher.php:227](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L227)
+- [includes/class-publisher.php:226](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L226)
 ```php
 \apply_filters( 'websub_feed_urls', $feed_urls, $post_id )
 ```

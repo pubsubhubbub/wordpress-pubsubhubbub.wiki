@@ -23,7 +23,7 @@ add_filter( 'websub_hub_urls', 'my_websub_hub_urls_callback' );
 
 ## Files
 
-- [includes/class-publisher.php:175](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L175)
+- [includes/class-publisher.php:174](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L174)
 ```php
 \apply_filters( 'websub_hub_urls', $hub_urls )
 ```
