@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_comment_feed_urls', 'my_pubsubhubbub_comment_feed_urls
 
 ## Files
 
-- [includes/class-publisher.php:56](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L56)
+- [includes/class-publisher.php:53](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L53)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_comment_feed_urls', array( $feed_urls, $comment_id ), '4.0.0', 'websub_comment_feed_urls' )
 ```

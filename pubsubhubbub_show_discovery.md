@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_show_discovery', 'my_pubsubhubbub_show_discovery_callb
 
 ## Files
 
-- [includes/functions.php:75](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L75)
+- [includes/functions.php:71](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L71)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_show_discovery', array( $show_discovery ), '4.0.0', 'websub_show_discovery' )
 ```

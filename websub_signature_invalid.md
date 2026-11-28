@@ -29,7 +29,7 @@ add_action( 'websub_signature_invalid', 'my_websub_signature_invalid_callback', 
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:233](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L233)
+- [includes/rest/class-subscriber-controller.php:234](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L234)
 ```php
 \do_action( 'websub_signature_invalid', $subscription_id, $topic, $signature )
 ```

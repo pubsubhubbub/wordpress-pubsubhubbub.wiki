@@ -23,7 +23,7 @@ add_filter( 'websub_supported_feed_types', 'my_websub_supported_feed_types_callb
 
 ## Files
 
-- [includes/functions.php:106](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L106)
+- [includes/functions.php:102](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L102)
 ```php
 \apply_filters( 'websub_supported_feed_types', $feed_types )
 ```

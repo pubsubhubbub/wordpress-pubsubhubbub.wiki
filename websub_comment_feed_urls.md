@@ -25,7 +25,7 @@ add_filter( 'websub_comment_feed_urls', 'my_websub_comment_feed_urls_callback', 
 
 ## Files
 
-- [includes/class-publisher.php:57](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L57)
+- [includes/class-publisher.php:54](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L54)
 ```php
 \apply_filters( 'websub_comment_feed_urls', $feed_urls, $comment_id )
 ```

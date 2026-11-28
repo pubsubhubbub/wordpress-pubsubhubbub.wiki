@@ -25,7 +25,7 @@ add_filter( 'websub_lease_seconds', 'my_websub_lease_seconds_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-subscriber.php:125](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L125)
+- [includes/class-subscriber.php:121](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-subscriber.php#L121)
 ```php
 \apply_filters( 'websub_lease_seconds', $args['lease_seconds'], $subscription_id )
 ```

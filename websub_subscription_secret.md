@@ -1,11 +1,15 @@
 
 Filter to get the secret for a subscription.
 
+Only called when the hub sent a signature.
+
 ## Auto-generated Example
 
 ```php
 /**
  * Filter to get the secret for a subscription.
+ * 
+ * Only called when the hub sent a signature.
  *
  * @param string $secret 
  * @param string $subscription_id 

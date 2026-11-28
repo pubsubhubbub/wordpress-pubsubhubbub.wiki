@@ -23,7 +23,7 @@ add_filter( 'websub_show_discovery_for_feed_types', 'my_websub_show_discovery_fo
 
 ## Files
 
-- [includes/functions.php:48](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L48)
+- [includes/functions.php:46](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L46)
 ```php
 \apply_filters( 'websub_show_discovery_for_feed_types', $supported_feed_types )
 ```

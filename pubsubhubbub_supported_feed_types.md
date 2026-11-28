@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_supported_feed_types', 'my_pubsubhubbub_supported_feed
 
 ## Files
 
-- [includes/functions.php:105](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L105)
+- [includes/functions.php:101](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L101)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_supported_feed_types', array( array( 'atom', 'rss2' ) ), '4.0.0', 'websub_supported_feed_types' )
 ```

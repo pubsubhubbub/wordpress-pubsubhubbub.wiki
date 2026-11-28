@@ -23,7 +23,7 @@ add_filter( 'websub_show_discovery', 'my_websub_show_discovery_callback' );
 
 ## Files
 
-- [includes/functions.php:76](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L76)
+- [includes/functions.php:72](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L72)
 ```php
 \apply_filters( 'websub_show_discovery', $show_discovery )
 ```

@@ -23,7 +23,7 @@ add_filter( 'websub_show_discovery_for_comment_feed_types', 'my_websub_show_disc
 
 ## Files
 
-- [includes/functions.php:58](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L58)
+- [includes/functions.php:56](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L56)
 ```php
 \apply_filters( 'websub_show_discovery_for_comment_feed_types', $supported_comment_feed_types )
 ```

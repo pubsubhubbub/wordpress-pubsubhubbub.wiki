@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_show_discovery_for_comment_feed_types', 'my_pubsubhubb
 
 ## Files
 
-- [includes/functions.php:57](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L57)
+- [includes/functions.php:55](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L55)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_show_discovery_for_comment_feed_types', array( get_supported_comment_feed_types() ), '4.0.0', 'websub_show_discovery_for_comment_feed_types' )
 ```

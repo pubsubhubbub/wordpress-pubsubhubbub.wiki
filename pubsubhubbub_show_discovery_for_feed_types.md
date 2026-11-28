@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_show_discovery_for_feed_types', 'my_pubsubhubbub_show_
 
 ## Files
 
-- [includes/functions.php:47](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L47)
+- [includes/functions.php:45](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L45)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_show_discovery_for_feed_types', array( get_supported_feed_types() ), '4.0.0', 'websub_show_discovery_for_feed_types' )
 ```
