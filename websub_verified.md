@@ -12,7 +12,7 @@ Fires when a subscription is verified.
  * @param int    $lease_seconds 
  * @param mixed $string_mode_the_mode 
  */
-function my_websub_verified_callback( string $subscription_id, string $topic, int $lease_seconds, $string_mode_the_mode ) {
+function my_websub_verified_callback( string $subscription_id, string $topic, int $lease_seconds = null, $string_mode_the_mode ) {
     // Your code here.
 }
 add_action( 'websub_verified', 'my_websub_verified_callback', 10, 4 );
@@ -22,12 +22,12 @@ add_action( 'websub_verified', 'my_websub_verified_callback', 10, 4 );
 
 - *`string`* `$subscription_id` The subscription identifier.
 - *`string`* `$topic` The topic URL.
-- *`int`* `$lease_seconds` The lease duration in seconds.
+- *`int|null`* `$lease_seconds` The lease duration in seconds, null for unsubscribe.
 - `$string_mode_the_mode` Other variable names: `$mode`
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:182](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L182)
+- [includes/rest/class-subscriber-controller.php:184](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L184)
 ```php
 \do_action( 'websub_verified', $subscription_id, $topic, $lease_seconds, $mode )
 ```

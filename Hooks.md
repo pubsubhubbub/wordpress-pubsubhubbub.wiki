@@ -14,7 +14,7 @@
 
 - [`websub_denied`](websub_denied) Fires when a subscription is denied by the hub.
 - [`websub_received`](websub_received) Fires when content is received from a hub.
-- [`websub_signature_invalid`](websub_signature_invalid) Fires when signature verification fails.
+- [`websub_signature_invalid`](websub_signature_invalid) Fires when the signature is missing or does not match.
 - [`websub_signature_valid`](websub_signature_valid) Fires when signature verification succeeds.
 - [`websub_subscription_secret`](websub_subscription_secret) Filter to get the secret for a subscription.
 - [`websub_verified`](websub_verified) Fires when a subscription is verified.
@@ -25,7 +25,7 @@
 - [`websub_lease_seconds`](websub_lease_seconds) Filter the requested lease duration.
 - [`websub_pre_{$mode}`](websub_pre_{$mode}) Fires before sending a subscription request.
 - [`websub_subscribe_args`](websub_subscribe_args) Filter subscription request arguments.
-- [`websub_{$mode}`](websub_{$mode}) Fires when a subscription request succeeds.
+- [`websub_{$mode}`](websub_{$mode}) This action is documented in includes/class-subscriber.php
 
 ## deprecated.php
 

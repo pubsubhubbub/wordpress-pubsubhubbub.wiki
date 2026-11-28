@@ -25,7 +25,7 @@ add_action( 'websub_denied', 'my_websub_denied_callback', 10, 3 );
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:142](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L142)
+- [includes/rest/class-subscriber-controller.php:144](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L144)
 ```php
 \do_action( 'websub_denied', $subscription_id, $topic, $reason )
 ```

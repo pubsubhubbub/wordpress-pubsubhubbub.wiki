@@ -29,7 +29,7 @@ add_filter( 'websub_verify_subscription', 'my_websub_verify_subscription_callbac
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:155](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L155)
+- [includes/rest/class-subscriber-controller.php:157](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L157)
 ```php
 \apply_filters( 'websub_verify_subscription', false, $subscription_id, $topic, $mode )
 ```
