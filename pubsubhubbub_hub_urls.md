@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_hub_urls', 'my_pubsubhubbub_hub_urls_callback', 10, 3 
 
 ## Files
 
-- [includes/class-publisher.php:173](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L173)
+- [includes/class-publisher.php:174](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L174)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_hub_urls', array( $hub_urls ), '4.0.0', 'websub_hub_urls' )
 ```

@@ -23,7 +23,7 @@ add_filter( 'websub_supported_comment_feed_types', 'my_websub_supported_comment_
 
 ## Files
 
-- [includes/functions.php:127](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L127)
+- [includes/functions.php:123](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/functions.php#L123)
 ```php
 \apply_filters( 'websub_supported_comment_feed_types', $feed_types )
 ```

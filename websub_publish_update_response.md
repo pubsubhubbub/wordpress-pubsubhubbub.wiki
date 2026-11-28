@@ -21,7 +21,7 @@ add_action( 'websub_publish_update_response', 'my_websub_publish_update_response
 
 ## Files
 
-- [includes/class-publisher.php:145](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L145)
+- [includes/class-publisher.php:146](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L146)
 ```php
 \do_action( 'websub_publish_update_response', $response )
 ```

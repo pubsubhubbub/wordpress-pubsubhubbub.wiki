@@ -27,7 +27,7 @@ add_action( 'websub_verified', 'my_websub_verified_callback', 10, 4 );
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:183](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L183)
+- [includes/rest/class-subscriber-controller.php:182](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L182)
 ```php
 \do_action( 'websub_verified', $subscription_id, $topic, $lease_seconds, $mode )
 ```

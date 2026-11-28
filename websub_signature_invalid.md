@@ -1,11 +1,15 @@
 
 Fires when signature verification fails.
 
+Per spec the content is locally ignored, but MAY be acknowledged with 2xx.
+
 ## Auto-generated Example
 
 ```php
 /**
  * Fires when signature verification fails.
+ * 
+ * Per spec the content is locally ignored, but MAY be acknowledged with 2xx.
  *
  * @param string $subscription_id 
  * @param string $topic 
@@ -25,7 +29,7 @@ add_action( 'websub_signature_invalid', 'my_websub_signature_invalid_callback', 
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:241](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L241)
+- [includes/rest/class-subscriber-controller.php:233](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L233)
 ```php
 \do_action( 'websub_signature_invalid', $subscription_id, $topic, $signature )
 ```

@@ -27,9 +27,9 @@ add_action( 'websub_received', 'my_websub_received_callback', 10, 4 );
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:264](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L264)
+- [includes/rest/class-subscriber-controller.php:246](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L246)
 ```php
-\do_action( 'websub_received', $subscription_id, $topic, $content, $content_type_value )
+\do_action( 'websub_received', $subscription_id, $topic, $content, $request->get_content_type()['value'] ?? '' )
 ```
 
 

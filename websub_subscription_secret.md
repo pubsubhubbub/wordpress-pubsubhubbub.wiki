@@ -25,7 +25,7 @@ add_filter( 'websub_subscription_secret', 'my_websub_subscription_secret_callbac
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:220](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L220)
+- [includes/rest/class-subscriber-controller.php:212](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L212)
 ```php
 \apply_filters( 'websub_subscription_secret', '', $subscription_id )
 ```

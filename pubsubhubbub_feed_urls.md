@@ -31,7 +31,7 @@ add_filter( 'pubsubhubbub_feed_urls', 'my_pubsubhubbub_feed_urls_callback', 10, 
 
 ## Files
 
-- [includes/class-publisher.php:225](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L225)
+- [includes/class-publisher.php:224](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/class-publisher.php#L224)
 ```php
 \apply_filters_deprecated( 'pubsubhubbub_feed_urls', array( $feed_urls, $post_id ), '4.0.0', 'websub_feed_urls' )
 ```

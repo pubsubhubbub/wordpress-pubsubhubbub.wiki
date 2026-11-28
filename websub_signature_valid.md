@@ -23,7 +23,7 @@ add_action( 'websub_signature_valid', 'my_websub_signature_valid_callback', 10, 
 
 ## Files
 
-- [includes/rest/class-subscriber-controller.php:232](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L232)
+- [includes/rest/class-subscriber-controller.php:222](https://github.com/pubsubhubbub/wordpress-pubsubhubbub/blob/main/includes/rest/class-subscriber-controller.php#L222)
 ```php
 \do_action( 'websub_signature_valid', $subscription_id, $topic )
 ```
